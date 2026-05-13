@@ -1,6 +1,6 @@
-# Reconocimiento de prendas con CLIP y FAISS — Reto Inditex (HackUDC)
+# Reconocimiento de prendas - Reto Inditex
 
-Este proyecto fue desarrollado para el reto de Inditex en el marco de la hackathon. Su objetivo es la clasificación automática de prendas en imágenes de catálogo mediante visión computacional, utilizando un modelo CLIP fine-tuned y búsqueda por similitud en una base de datos vectorial con FAISS.
+Este proyecto fue desarrollado para el reto de Inditex durante el HackUDC 2026 por un grupo de estudiantes de primer curso de Ingeniería Informática e Ingeniería de Datos de la FIC (Facultad de Informática de A Coruña). Su objetivo es la clasificación automática de prendas en imágenes de catálogo mediante visión computacional, utilizando un modelo CLIP fine-tuned y búsqueda por similitud en una base de datos vectorial con FAISS.
 
 El sistema permite subir una imagen de una prenda (por archivo o URL) y obtener como resultado los productos más similares del catálogo, ordenados por nivel de semejanza visual.
 
