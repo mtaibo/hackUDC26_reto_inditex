@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 236" width="840" height="236" role="img" aria-label="HackUDC 2026 repository and training summary">
+  <rect x="0.5" y="0.5" width="839" height="235" rx="12" fill="#fafafa" stroke="#d6dae2" stroke-width="1" />
+  <text x="24" y="24" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.5">COMPONENT</text>
+  <text x="186" y="24" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.5">DETAILS</text>
+  <text x="644" y="24" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.5">STACK / VALUE</text>
+  <line x1="0.5" y1="36" x2="839.5" y2="36" stroke="#d6dae2" stroke-width="1" />
+  <text x="24" y="61" fill="#2457d6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">model/train.ipynb</text>
+  <text x="186" y="61" fill="#525660" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Data prep, contrastive fine-tune, embedding &amp; FAISS indexing</text>
+  <text x="644" y="61" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">PyTorch · OpenCLIP</text>
+  <line x1="24" y1="76" x2="816" y2="76" stroke="#e6e8ee" stroke-width="1" />
+  <text x="24" y="101" fill="#2457d6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">model/best_model.pt</text>
+  <text x="186" y="101" fill="#525660" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Fine-tuned ViT-B/32 weights (AdamW, lr 1e-5, batch 32, LFS)</text>
+  <text x="644" y="101" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">31.1% recall@5</text>
+  <line x1="24" y1="116" x2="816" y2="116" stroke="#e6e8ee" stroke-width="1" />
+  <text x="24" y="141" fill="#2457d6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">model/*.faiss</text>
+  <text x="186" y="141" fill="#525660" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Flat inner-product vector index + Parquet catalogue metadata</text>
+  <text x="644" y="141" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">4,012 items · 512-dim</text>
+  <line x1="24" y1="156" x2="816" y2="156" stroke="#e6e8ee" stroke-width="1" />
+  <text x="24" y="181" fill="#2457d6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">api.py</text>
+  <text x="186" y="181" fill="#525660" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">FastAPI inference server (/predict, /predict_url, /health)</text>
+  <text x="644" y="181" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">FastAPI · Uvicorn</text>
+  <line x1="24" y1="196" x2="816" y2="196" stroke="#e6e8ee" stroke-width="1" />
+  <text x="24" y="221" fill="#2457d6" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11.5" font-weight="600">web.html</text>
+  <text x="186" y="221" fill="#525660" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Single-page frontend with file upload, URL lookup and scores</text>
+  <text x="644" y="221" fill="#838894" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5">HTML · CSS · JS</text>
+</svg>

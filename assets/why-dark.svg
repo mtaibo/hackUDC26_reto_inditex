@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 192" width="840" height="192" role="img" aria-label="Why HackUDC 2026 was built">
+  <rect x="0.5" y="0.5" width="839" height="191" rx="12" fill="#121317" stroke="#282c35" stroke-width="1" />
+  <line x1="0.5" y1="96" x2="839.5" y2="96" stroke="#282c35" stroke-width="1" />
+  <line x1="420" y1="0.5" x2="420" y2="191.5" stroke="#282c35" stroke-width="1" />
+  <text x="24" y="28" fill="#6895fa" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="600">01</text>
+  <text x="24" y="49" fill="#f2f3f5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.2">Search by appearance</text>
+  <text x="24" y="69" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Match full-outfit editorial photos to</text>
+  <text x="24" y="84" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">catalogue items without tags or text.</text>
+  <text x="444" y="28" fill="#6895fa" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="600">02</text>
+  <text x="444" y="49" fill="#f2f3f5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.2">CPU-friendly fine-tuning</text>
+  <text x="444" y="69" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">Unfroze only the last 4 ViT blocks so</text>
+  <text x="444" y="84" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">training fit on Google Colab CPU.</text>
+  <text x="24" y="123" fill="#6895fa" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="600">03</text>
+  <text x="24" y="144" fill="#f2f3f5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.2">Millisecond retrieval</text>
+  <text x="24" y="164" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">512-dim L2-normalised vectors in FAISS</text>
+  <text x="24" y="179" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">IndexFlatIP return top-k matches fast.</text>
+  <text x="444" y="123" fill="#6895fa" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="600">04</text>
+  <text x="444" y="144" fill="#f2f3f5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="-0.2">End-to-end weekend app</text>
+  <text x="444" y="164" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">FastAPI inference API plus drag-and-drop</text>
+  <text x="444" y="179" fill="#9ea3ae" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="12.5">web UI ready to run in Docker Compose.</text>
+</svg>
